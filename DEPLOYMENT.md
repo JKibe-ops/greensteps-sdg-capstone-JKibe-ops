@@ -6,8 +6,8 @@ This document records deployment work for both the client and API. Complete the 
 
 - **Client:** Netlify static host
 - **API:** Netlify Functions
-- **Frontend URL:** `PENDING - awaiting public deployment`
-- **API URL:** `PENDING - awaiting public deployment`
+- **Frontend URL:** https://greensteps-sdg-jkibe-ops.netlify.app
+- **API URL:** https://greensteps-sdg-jkibe-ops.netlify.app/api
 
 ## API deployment
 
@@ -51,3 +51,7 @@ The application is configured to use the same-origin `/api` route when `VITE_API
 ## Issues to record after deployment
 
 Provider build or runtime errors, environment-variable corrections, DNS or TLS issues, CORS configuration changes, and any post-deployment routing fixes should be added here with the resolution.
+
+## Resolved deployment issue
+
+The live API was initially routed through an Express bundle that triggered an ESM directory-resolution error on Netlify. The API was replaced with a native Netlify Function handler and routed under `/api/*`; the live health, challenge, and pledge endpoints now pass.

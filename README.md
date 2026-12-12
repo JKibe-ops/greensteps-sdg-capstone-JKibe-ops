@@ -77,8 +77,9 @@ The API test suite contains unit coverage for impact calculations and service fi
 
 ## Live deployment
 
-- **Frontend:** Deployment URL to be added after production deployment
-- **Backend/API:** Deployment URL to be added after production deployment
+- **Frontend:** https://greensteps-sdg-jkibe-ops.netlify.app
+- **Backend/API:** https://greensteps-sdg-jkibe-ops.netlify.app/api
+- **Repository:** https://github.com/JKibe-ops/greensteps-sdg-capstone-JKibe-ops
 
 Deployment steps and production configuration are recorded in [DEPLOYMENT.md](DEPLOYMENT.md).
 
@@ -86,3 +87,5 @@ Deployment steps and production configuration are recorded in [DEPLOYMENT.md](DE
 
 - [Desktop home](screenshots/desktop-home.png)
 - [Mobile home](screenshots/mobile-home.png)
+- [Live desktop home](screenshots/live-desktop-home.png)
+- [Live mobile home](screenshots/live-mobile-home.png)
