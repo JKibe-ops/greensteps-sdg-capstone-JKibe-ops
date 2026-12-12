@@ -1,0 +1,54 @@
+redirectsOrigin = "config"
+plugins = []
+functionsDirectory = "C:\\Users\\hp\\.copilot\\chats\\f1bdb9e5-9ed1-4d75-8089-acb3f71f1218\\api\\netlify\\functions"
+functionsDirectoryOrigin = "config-v1"
+headers = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "C:\\Users\\hp\\.copilot\\chats\\f1bdb9e5-9ed1-4d75-8089-acb3f71f1218\\client\\dist"
+publishOrigin = "config"
+commandOrigin = "config"
+command = "npm install && npm run build"
+functions = "C:\\Users\\hp\\.copilot\\chats\\f1bdb9e5-9ed1-4d75-8089-acb3f71f1218\\api\\netlify\\functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[[redirects]]
+from = "/api/*"
+to = "/.netlify/functions/api/:splat"
+status = 200.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
