@@ -4,8 +4,8 @@ This document records deployment work for both the client and API. Complete the 
 
 ## Production targets
 
-- **Client:** static host such as Netlify or Cloudflare Pages
-- **API:** Node host such as Render or Railway
+- **Client:** Netlify static host
+- **API:** Netlify Functions
 - **Frontend URL:** `PENDING - awaiting public deployment`
 - **API URL:** `PENDING - awaiting public deployment`
 
