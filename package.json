@@ -1,0 +1,14 @@
+{
+  "name": "greensteps-sdg-capstone",
+  "private": true,
+  "workspaces": ["api", "client"],
+  "scripts": {
+    "dev": "concurrently -n api,client -c blue,green \"npm run dev -w api\" \"npm run dev -w client\"",
+    "build": "npm run build -w api && npm run build -w client",
+    "test": "npm run test -w api",
+    "start": "npm run start -w api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
